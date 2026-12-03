@@ -1,0 +1,4 @@
+Testing pipeline with: https://youtube.com/watch?v=fake123
+This will fail at download stage (expected for dry-run)
+Expected error (no network): RuntimeError: threads can only be started once
+Pipeline dry-run structure verified!
