@@ -1,0 +1,89 @@
+{
+  "name": "reaction",
+  "description": "Expressive template for reaction videos",
+  "intro": {
+    "enabled": true,
+    "duration": 2.0,
+    "animation": "zoom",
+    "background": "reaction_frame",
+    "text_template": "REACTING TO: {title}",
+    "font": "Bangers-Regular",
+    "font_size": 85,
+    "color": "#FF3366"
+  },
+  "outro": {
+    "enabled": true,
+    "duration": 2.5,
+    "animation": "zoom",
+    "text": "O que achou? Comenta! 👇",
+    "cta_text": "Inscreva-se para mais reações",
+    "font": "Bangers-Regular",
+    "font_size": 50,
+    "color": "#FF3366"
+  },
+  "subtitle": {
+    "style": "word_highlight",
+    "font": "Bangers-Regular",
+    "size": 75,
+    "color": "#FFFFFF",
+    "outline": {
+      "color": "#000000",
+      "width": 4
+    },
+    "highlight_color": "#FF3366",
+    "position": "bottom-center",
+    "margin_bottom": 250,
+    "max_lines": 2,
+    "chars_per_line": 35,
+    "animation_duration": 0.08,
+    "shadow": true,
+    "shadow_color": "#000000",
+    "shadow_offset": [
+      3,
+      3
+    ]
+  },
+  "effects": {
+    "auto_zoom": {
+      "enabled": true,
+      "range": [
+        1.0,
+        1.35
+      ],
+      "speed": "medium"
+    },
+    "emojis": {
+      "enabled": true,
+      "animation": "pop",
+      "duration": 2.5,
+      "size": 100
+    },
+    "beat_sync": {
+      "enabled": false
+    },
+    "face_cam_border": {
+      "enabled": true,
+      "color": "#FF3366",
+      "width": 8
+    }
+  },
+  "branding": {
+    "watermark": {
+      "enabled": true,
+      "text": "@reactor",
+      "position": "top-left",
+      "opacity": 0.5,
+      "font_size": 36,
+      "font": "Bangers-Regular",
+      "color": "#FF3366",
+      "margin": 30
+    }
+  },
+  "color_scheme": {
+    "primary": "#FF3366",
+    "secondary": "#FFCC00",
+    "background": "#0F0F0F",
+    "text": "#FFFFFF",
+    "accent": "#00FFFF"
+  }
+}

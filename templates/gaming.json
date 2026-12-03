@@ -1,0 +1,88 @@
+{
+  "name": "gaming",
+  "description": "High-energy template for gaming highlights",
+  "intro": {
+    "enabled": true,
+    "duration": 2.5,
+    "animation": "glitch",
+    "background": "gameplay_blur",
+    "text_template": "{streamer} | {game}",
+    "font": "Rajdhani-Bold",
+    "font_size": 90,
+    "color": "#00FF88"
+  },
+  "outro": {
+    "enabled": true,
+    "duration": 2.0,
+    "animation": "glitch",
+    "text": "GG! 🎮",
+    "cta_text": "Follow para mais gameplay",
+    "font": "Rajdhani-Medium",
+    "font_size": 55,
+    "color": "#00FF88"
+  },
+  "subtitle": {
+    "style": "karaoke",
+    "font": "Rajdhani-Bold",
+    "size": 78,
+    "color": "#FFFFFF",
+    "outline": {
+      "color": "#000000",
+      "width": 4
+    },
+    "highlight_color": "#00FF88",
+    "position": "bottom-center",
+    "margin_bottom": 240,
+    "max_lines": 2,
+    "chars_per_line": 38,
+    "animation_duration": 0.1,
+    "shadow": true,
+    "shadow_color": "#000000",
+    "shadow_offset": [
+      3,
+      3
+    ]
+  },
+  "effects": {
+    "auto_zoom": {
+      "enabled": true,
+      "range": [
+        1.0,
+        1.4
+      ],
+      "speed": "fast"
+    },
+    "emojis": {
+      "enabled": true,
+      "animation": "bounce",
+      "duration": 1.5
+    },
+    "beat_sync": {
+      "enabled": true,
+      "sensitivity": 0.7
+    },
+    "hit_markers": {
+      "enabled": true,
+      "style": "crosshair"
+    }
+  },
+  "branding": {
+    "watermark": {
+      "enabled": true,
+      "text": "@gamer_handle",
+      "position": "top-right",
+      "opacity": 0.5,
+      "font_size": 32,
+      "font": "Rajdhani-Regular",
+      "color": "#00FF88",
+      "margin": 35
+    }
+  },
+  "color_scheme": {
+    "primary": "#00FF88",
+    "secondary": "#FF6B35",
+    "background": "#0D0D0D",
+    "text": "#FFFFFF",
+    "accent": "#FFD700"
+  }
+}

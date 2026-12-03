@@ -1,0 +1,83 @@
+{
+  "name": "default",
+  "description": "Clean, minimal template for general content",
+  "intro": {
+    "enabled": true,
+    "duration": 3.0,
+    "animation": "fade",
+    "background": "blur",
+    "text_template": "{streamer}",
+    "font": "Inter-Bold",
+    "font_size": 80,
+    "color": "#FFFFFF"
+  },
+  "outro": {
+    "enabled": true,
+    "duration": 2.0,
+    "animation": "fade",
+    "text": "Follow para mais!",
+    "cta_text": "Inscreva-se 👇",
+    "font": "Inter-Medium",
+    "font_size": 60,
+    "color": "#FFFFFF"
+  },
+  "subtitle": {
+    "style": "karaoke",
+    "font": "Inter-Bold",
+    "size": 72,
+    "color": "#FFFFFF",
+    "outline": {
+      "color": "#000000",
+      "width": 3
+    },
+    "highlight_color": "#FFD700",
+    "position": "bottom-center",
+    "margin_bottom": 220,
+    "max_lines": 2,
+    "chars_per_line": 42,
+    "animation_duration": 0.15,
+    "shadow": true,
+    "shadow_color": "#000000",
+    "shadow_offset": [
+      2,
+      2
+    ]
+  },
+  "effects": {
+    "auto_zoom": {
+      "enabled": true,
+      "range": [
+        1.0,
+        1.25
+      ],
+      "speed": "medium"
+    },
+    "emojis": {
+      "enabled": true,
+      "animation": "pop",
+      "duration": 2.0
+    },
+    "beat_sync": {
+      "enabled": false
+    }
+  },
+  "branding": {
+    "watermark": {
+      "enabled": true,
+      "text": "@handle",
+      "position": "top-right",
+      "opacity": 0.4,
+      "font_size": 36,
+      "font": "Inter-Regular",
+      "color": "#FFFFFF",
+      "margin": 40
+    }
+  },
+  "color_scheme": {
+    "primary": "#FF6B35",
+    "secondary": "#F7931E",
+    "background": "#1A1A2E",
+    "text": "#FFFFFF",
+    "accent": "#FFD700"
+  }
+}

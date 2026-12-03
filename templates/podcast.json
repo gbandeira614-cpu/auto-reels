@@ -1,0 +1,85 @@
+{
+  "name": "podcast",
+  "description": "Clean, readable template for podcast clips",
+  "intro": {
+    "enabled": true,
+    "duration": 3.5,
+    "animation": "fade",
+    "background": "solid",
+    "text_template": "{podcast_name} | Ep. {episode}",
+    "font": "Merriweather-Bold",
+    "font_size": 70,
+    "color": "#F5F5DC"
+  },
+  "outro": {
+    "enabled": true,
+    "duration": 3.0,
+    "animation": "fade",
+    "text": "Ouça o episódio completo",
+    "cta_text": "Link na bio 🎙️",
+    "font": "Merriweather-Regular",
+    "font_size": 55,
+    "color": "#D4A574"
+  },
+  "subtitle": {
+    "style": "karaoke",
+    "font": "Merriweather-Bold",
+    "size": 68,
+    "color": "#F5F5DC",
+    "outline": {
+      "color": "#2C1810",
+      "width": 3
+    },
+    "highlight_color": "#D4A574",
+    "position": "bottom-center",
+    "margin_bottom": 200,
+    "max_lines": 3,
+    "chars_per_line": 48,
+    "animation_duration": 0.2,
+    "shadow": true,
+    "shadow_color": "#2C1810",
+    "shadow_offset": [
+      2,
+      2
+    ]
+  },
+  "effects": {
+    "auto_zoom": {
+      "enabled": true,
+      "range": [
+        1.0,
+        1.15
+      ],
+      "speed": "slow"
+    },
+    "emojis": {
+      "enabled": false
+    },
+    "beat_sync": {
+      "enabled": false
+    },
+    "speaker_labels": {
+      "enabled": true,
+      "position": "left"
+    }
+  },
+  "branding": {
+    "watermark": {
+      "enabled": true,
+      "text": "@podcast_handle",
+      "position": "bottom-left",
+      "opacity": 0.3,
+      "font_size": 28,
+      "font": "Merriweather-Regular",
+      "color": "#D4A574",
+      "margin": 50
+    }
+  },
+  "color_scheme": {
+    "primary": "#D4A574",
+    "secondary": "#8B6914",
+    "background": "#1A1612",
+    "text": "#F5F5DC",
+    "accent": "#FFD700"
+  }
+}
