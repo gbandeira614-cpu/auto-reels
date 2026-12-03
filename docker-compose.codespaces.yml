@@ -1,0 +1,38 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: runtime
+    container_name: auto-reels-codespaces
+    volumes:
+      - ./work:/app/work
+      - ./output:/app/output
+      - ./templates:/app/templates:ro
+      - ./config_local.yaml:/app/config_local.yaml:ro
+      - ./queue.db:/app/queue.db
+    environment:
+      - PYTHONUNBUFFERED=1
+    deploy:
+      resources:
+        limits:
+          cpus: '3.5'
+          memory: 14G
+    command: sleep infinity
+
+  test:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: runtime
+    container_name: auto-reels-test
+    volumes:
+      - ./work:/app/work
+      - ./output:/app/output
+      - ./templates:/app/templates:ro
+      - ./config_local.yaml:/app/config_local.yaml:ro
+    environment:
+      - PYTHONUNBUFFERED=1
+    entrypoint: ["python", "-m", "pytest", "tests/", "-v"]
